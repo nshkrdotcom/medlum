@@ -1,4 +1,10 @@
+debug_dir = Path.expand("../gemini_ex/debug", __DIR__)
+File.mkdir_p!(debug_dir)
+
 alias Medlum.Repo
+debug_dir = Path.expand("../gemini_ex/debug", __DIR__)
+File.mkdir_p!(debug_dir)
+
 alias Medlum.Reports.{ReportRun, ReportSectionRun, CacheSettings}
 import Ecto.Query
 
@@ -20,7 +26,7 @@ IO.puts("Cache Name: #{latest_run.cached_content_name}")
 
 # Get system prompt from template
 system_prompt = latest_run.template.system_prompt || "You are a medical AI assistant."
-File.write!("/home/home/p/g/n/gemini_ex/debug/system_prompt.txt", system_prompt)
+File.write!("#{debug_dir}/system_prompt.txt", system_prompt)
 
 # Get a failed section
 failed_section =
@@ -45,11 +51,11 @@ if failed_section do
   # Write output schema
   schema = failed_section.section_template.output_schema
   schema_json = if schema, do: Jason.encode!(schema, pretty: true), else: "{}"
-  File.write!("/home/home/p/g/n/gemini_ex/debug/output_schema.json", schema_json)
+  File.write!("#{debug_dir}/output_schema.json", schema_json)
 
   # Write prompt template
   File.write!(
-    "/home/home/p/g/n/gemini_ex/debug/prompt_template.txt",
+    "#{debug_dir}/prompt_template.txt",
     failed_section.section_template.prompt_template || ""
   )
 
@@ -57,7 +63,7 @@ if failed_section do
   prompt_inputs = failed_section.llm_invocation.prompt_context || %{}
 
   File.write!(
-    "/home/home/p/g/n/gemini_ex/debug/actual_prompt.txt",
+    "#{debug_dir}/actual_prompt.txt",
     failed_section.llm_invocation.prompt_text || ""
   )
 
@@ -74,11 +80,11 @@ if failed_section do
   }
 
   File.write!(
-    "/home/home/p/g/n/gemini_ex/debug/metadata.json",
+    "#{debug_dir}/metadata.json",
     Jason.encode!(metadata, pretty: true)
   )
 
-  IO.puts("\nFiles written to /home/home/p/g/n/gemini_ex/debug/")
+  IO.puts("\nFiles written to #{debug_dir}/")
   IO.puts("  - system_prompt.txt")
   IO.puts("  - output_schema.json")
   IO.puts("  - prompt_template.txt")
