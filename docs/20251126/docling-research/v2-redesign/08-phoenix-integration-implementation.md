@@ -92,13 +92,13 @@ Conversion.Adapter.enqueue()             JobTracker + BackendRouter
 ### Step 1.1: Run Migration
 
 ```bash
-wsl -d ubuntu-dev bash -c ". /home/home/.asdf/asdf.sh && cd /path/to/medlum && mix ecto.migrate"
+wsl bash -lc "cd /path/to/medlum && mix ecto.migrate"
 ```
 
 ### Step 1.2: Verify Migration
 
 ```bash
-wsl -d ubuntu-dev bash -c ". /home/home/.asdf/asdf.sh && cd /path/to/medlum && mix ecto.migrations"
+wsl bash -lc "cd /path/to/medlum && mix ecto.migrations"
 ```
 
 Expected output:
@@ -109,7 +109,7 @@ Expected output:
 ### Step 1.3: Verify Table in IEx
 
 ```bash
-wsl -d ubuntu-dev bash -c ". /home/home/.asdf/asdf.sh && cd /path/to/medlum && iex -S mix"
+wsl bash -lc "cd /path/to/medlum && iex -S mix"
 ```
 
 ```elixir
@@ -728,19 +728,19 @@ end
 ### Step 7.1: Verify Compilation
 
 ```bash
-wsl -d ubuntu-dev bash -c ". /home/home/.asdf/asdf.sh && cd /path/to/medlum && mix compile --warnings-as-errors"
+wsl bash -lc "cd /path/to/medlum && mix compile --warnings-as-errors"
 ```
 
 ### Step 7.2: Run All Conversion Tests
 
 ```bash
-wsl -d ubuntu-dev bash -c ". /home/home/.asdf/asdf.sh && cd /path/to/medlum && mix test test/medlum/conversion/"
+wsl bash -lc "cd /path/to/medlum && mix test test/medlum/conversion/"
 ```
 
 ### Step 7.3: Manual IEx Verification
 
 ```bash
-wsl -d ubuntu-dev bash -c ". /home/home/.asdf/asdf.sh && cd /path/to/medlum && iex -S mix"
+wsl bash -lc "cd /path/to/medlum && iex -S mix"
 ```
 
 ```elixir
@@ -770,7 +770,7 @@ false  # Expected if no backends
 Start Docling backend first:
 
 ```bash
-wsl -d ubuntu-dev bash -c "cd /path/to/medlum && ./scripts/docling-compose.sh up"
+wsl bash -c "cd /path/to/medlum && ./scripts/docling-compose.sh up"
 ```
 
 Then test:

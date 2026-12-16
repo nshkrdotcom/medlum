@@ -26,59 +26,59 @@ Read these files to understand what exists today:
 
 #### Core Elixir Integration
 ```
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\lib\medlum\docling\docling.ex
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\lib\medlum\docling\http.ex
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\lib\medlum\docling\backend.ex
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\lib\medlum\docling\setting.ex
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\lib\medlum\docling\settings.ex
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\lib\medlum\docling\queue.ex
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\lib\medlum\docling\sse_consumer.ex
+.\lib\medlum\docling\docling.ex
+.\lib\medlum\docling\http.ex
+.\lib\medlum\docling\backend.ex
+.\lib\medlum\docling\setting.ex
+.\lib\medlum\docling\settings.ex
+.\lib\medlum\docling\queue.ex
+.\lib\medlum\docling\sse_consumer.ex
 ```
 
 #### Backend Implementations
 ```
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\lib\medlum\docling\backends\local.ex
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\lib\medlum\docling\backends\remote.ex
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\lib\medlum\docling\backends\vast_ai.ex
+.\lib\medlum\docling\backends\local.ex
+.\lib\medlum\docling\backends\remote.ex
+.\lib\medlum\docling\backends\vast_ai.ex
 ```
 
 #### Vast.ai Integration
 ```
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\lib\medlum\docling\vast_ai\instance_manager.ex
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\lib\medlum\docling\vast_ai\auto_shutdown.ex
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\lib\medlum\docling\vast_ai\activity_tracker.ex
+.\lib\medlum\docling\vast_ai\instance_manager.ex
+.\lib\medlum\docling\vast_ai\auto_shutdown.ex
+.\lib\medlum\docling\vast_ai\activity_tracker.ex
 ```
 
 #### Web/LiveView Integration
 ```
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\lib\medlum_web\live\reports_live.ex
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\lib\medlum_web\live\admin\docling_settings_live.ex
+.\lib\medlum_web\live\reports_live.ex
+.\lib\medlum_web\live\admin\docling_settings_live.ex
 ```
 
 #### Python Docling Service
 ```
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\docling_service\app\main.py
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\docling_service\Dockerfile.gpu
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\docling_service\Dockerfile.gpu-base
+.\docling_service\app\main.py
+.\docling_service\Dockerfile.gpu
+.\docling_service\Dockerfile.gpu-base
 ```
 
 #### Docling Fork (if it exists)
 ```
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\docling\docling\document_converter.py
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\docling\pyproject.toml
+.\docling\docling\document_converter.py
+.\docling\pyproject.toml
 ```
 
 #### Configuration
 ```
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\config\config.exs
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\config\test.exs
+.\config\config.exs
+.\config\test.exs
 ```
 
 #### Scripts
 ```
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\scripts\docling-ports.env
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\scripts\docling-compose.sh
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\docker-compose.yml
+.\scripts\docling-ports.env
+.\scripts\docling-compose.sh
+.\docker-compose.yml
 ```
 
 ### Phase 2: Read the Original Analysis
@@ -86,13 +86,13 @@ Read these files to understand what exists today:
 These documents analyzed the current state and identified problems:
 
 ```
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\docs\20251126\docling-research\00-overview.md
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\docs\20251126\docling-research\01-elixir-core.md
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\docs\20251126\docling-research\02-docker-deployment.md
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\docs\20251126\docling-research\03-docling-fork.md
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\docs\20251126\docling-research\04-testing.md
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\docs\20251126\docling-research\05-web-liveview.md
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\docs\20251126\docling-research\06-extraction-analysis.md
+.\docs\20251126\docling-research\00-overview.md
+.\docs\20251126\docling-research\01-elixir-core.md
+.\docs\20251126\docling-research\02-docker-deployment.md
+.\docs\20251126\docling-research\03-docling-fork.md
+.\docs\20251126\docling-research\04-testing.md
+.\docs\20251126\docling-research\05-web-liveview.md
+.\docs\20251126\docling-research\06-extraction-analysis.md
 ```
 
 ### Phase 3: Review the Proposed Redesign
@@ -100,13 +100,13 @@ These documents analyzed the current state and identified problems:
 These are the documents you are critically reviewing:
 
 ```
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\docs\20251126\docling-research\v2-redesign\00-redesign-overview.md
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\docs\20251126\docling-research\v2-redesign\01-architecture.md
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\docs\20251126\docling-research\v2-redesign\02-resilience.md
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\docs\20251126\docling-research\v2-redesign\03-telemetry.md
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\docs\20251126\docling-research\v2-redesign\04-testing.md
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\docs\20251126\docling-research\v2-redesign\05-ui-abstraction.md
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\docs\20251126\docling-research\v2-redesign\06-migration-plan.md
+.\docs\20251126\docling-research\v2-redesign\00-redesign-overview.md
+.\docs\20251126\docling-research\v2-redesign\01-architecture.md
+.\docs\20251126\docling-research\v2-redesign\02-resilience.md
+.\docs\20251126\docling-research\v2-redesign\03-telemetry.md
+.\docs\20251126\docling-research\v2-redesign\04-testing.md
+.\docs\20251126\docling-research\v2-redesign\05-ui-abstraction.md
+.\docs\20251126\docling-research\v2-redesign\06-migration-plan.md
 ```
 
 ---
@@ -339,7 +339,7 @@ Write a comprehensive review document that includes:
 
 Write your review to:
 ```
-\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\docs\20251126\docling-research\v2-redesign\REVIEW-RESPONSE.md
+.\docs\20251126\docling-research\v2-redesign\REVIEW-RESPONSE.md
 ```
 
 ---

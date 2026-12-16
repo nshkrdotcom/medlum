@@ -44,8 +44,8 @@ Investigation into why `max_concurrency_per_model: 1` wasn't being respected rev
 - **gemini_ex 0.7.2** - Streaming rate limiter integration (planned)
 
 See also:
-- `/home/home/p/g/n/gemini_ex/docs/20251205/rate_limiting/gemini_rate_limiting_and_model_aliases.md`
-- `/home/home/p/g/n/gemini_ex/docs/20251205/rate_limiting/streaming_rate_limiter_integration.md`
+- `../gemini_ex/docs/20251205/rate_limiting/gemini_rate_limiting_and_model_aliases.md`
+- `../gemini_ex/docs/20251205/rate_limiting/streaming_rate_limiter_integration.md`
 
 ## Success Criteria
 

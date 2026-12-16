@@ -15,13 +15,13 @@ This document is part of the NSAI Master Plan series. For full context, see:
 
 | Document | Location | Purpose |
 |----------|----------|---------|
-| Executive Vision | `~/p/g/North-Shore-AI/tinkerer/brainstorm/20251129/00_EXECUTIVE_VISION.md` | Overall NSAI platform strategy, topology independence |
-| Architecture Atlas | `~/p/g/North-Shore-AI/tinkerer/brainstorm/20251129/01_ARCHITECTURE_ATLAS.md` | ALTAR/Snakepit architecture for tool orchestration |
-| Integration Matrix | `~/p/g/North-Shore-AI/tinkerer/brainstorm/20251129/02_INTEGRATION_MATRIX.md` | LLM providers, storage, security integrations |
-| Funding Strategy | `~/p/g/North-Shore-AI/tinkerer/brainstorm/20251129/04_FUNDING_STRATEGY.md` | $10M engineering budget, healthcare market analysis |
-| Deployment Topologies | `~/p/g/North-Shore-AI/tinkerer/brainstorm/20251129/05_DEPLOYMENT_TOPOLOGIES.md` | Airgapped deployment for data sovereignty |
-| CNS Research | `~/p/g/North-Shore-AI/tinkerer/brainstorm/20251129/06_CNS_RESEARCH_AGENDA.md` | Research methods applicable to medical literature |
-| 24-Month Roadmap | `~/p/g/North-Shore-AI/tinkerer/brainstorm/20251129/07_ROADMAP.md` | Platform timeline |
+| Executive Vision | `../North-Shore-AI/tinkerer/brainstorm/20251129/00_EXECUTIVE_VISION.md` | Overall NSAI platform strategy, topology independence |
+| Architecture Atlas | `../North-Shore-AI/tinkerer/brainstorm/20251129/01_ARCHITECTURE_ATLAS.md` | ALTAR/Snakepit architecture for tool orchestration |
+| Integration Matrix | `../North-Shore-AI/tinkerer/brainstorm/20251129/02_INTEGRATION_MATRIX.md` | LLM providers, storage, security integrations |
+| Funding Strategy | `../North-Shore-AI/tinkerer/brainstorm/20251129/04_FUNDING_STRATEGY.md` | $10M engineering budget, healthcare market analysis |
+| Deployment Topologies | `../North-Shore-AI/tinkerer/brainstorm/20251129/05_DEPLOYMENT_TOPOLOGIES.md` | Airgapped deployment for data sovereignty |
+| CNS Research | `../North-Shore-AI/tinkerer/brainstorm/20251129/06_CNS_RESEARCH_AGENDA.md` | Research methods applicable to medical literature |
+| 24-Month Roadmap | `../North-Shore-AI/tinkerer/brainstorm/20251129/07_ROADMAP.md` | Platform timeline |
 
 ---
 

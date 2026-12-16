@@ -17,7 +17,7 @@ The Medlum fork extends Docling 2.63.0 with **real-time progress telemetry** for
 
 ### Repository Details
 
-- **Location:** `\\wsl.localhost\ubuntu-dev\home\home\p\g\n\medlum\docling`
+- **Location:** `.\docling`
 - **Remote (origin):** `n:nshkrdotcom/docling.git`
 - **Remote (upstream):** `https://github.com/docling-project/docling.git`
 - **Base Version:** 2.63.0 (stable)
